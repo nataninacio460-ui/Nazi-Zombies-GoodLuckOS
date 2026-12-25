@@ -1,70 +1,75 @@
-Nazi Zombies: Portable — goodluckOS
+Nazi Zombies: Portable
 
-An unofficial community adaptation of Nazi Zombies: Portable (NZ:P) for devices running goodluckOS.
+Community port for goodluckOS
+
+""Platform" (https://img.shields.io/badge/Platform-goodluckOS-blue)" (https://github.com/CodeZombie/goodluckOS)
+""Architecture" (https://img.shields.io/badge/Architecture-ARMv7-orange)" (#compatibility)
+""Version" (https://img.shields.io/badge/Version-0.1.0-green)" (#project-status)
+""Status" (https://img.shields.io/badge/Status-In%20Development-yellow)" (#project-status)
+
+A community adaptation of Nazi Zombies: Portable (NZ:P) for handheld devices running goodluckOS.
+
+---
 
 About
 
-This project aims to adapt the PortMaster version of Nazi Zombies: Portable to run on goodluckOS-compatible devices.
+This project brings the PortMaster version of Nazi Zombies: Portable to goodluckOS-compatible handheld devices.
 
-The repository contains documentation and files related to this adaptation.
+The goal is to adapt the existing port, configure the required files and provide a working experience on supported hardware.
 
-Project Origins
+Features
 
-This adaptation is based on the PortMaster release of Nazi Zombies: Portable.
+- Nazi Zombies: Portable gameplay.
+- Adaptation for goodluckOS.
+- ARMv7 compatibility target.
+- Dedicated launch configuration.
+- Handheld-focused experience.
 
-- Original game: "NZ:P Team" (https://github.com/nzp-team/nzportable)
-- PortMaster release: "Nazi Zombies — PortMaster" (https://portmaster.games/port/?name=nazizombies)
-- Target operating system: "goodluckOS" (https://github.com/CodeZombie/goodluckOS)
-- Original documentation: "NZ:P Documentation" (https://docs.nzp.gay/)
+Compatibility
+
+Component| Target
+Operating system| goodluckOS
+Architecture| ARMv7
+Device family| Compatible handheld devices
+Status| Testing required
+
+Compatibility may vary depending on the device and system version.
+
+Installation
+
+Coming soon.
+
+Installation instructions will be published after the adaptation has been tested and the required package structure has been finalized.
+
+Downloads
+
+No public release available yet.
+
+Download packages will be published here when a tested and authorized release is ready.
+
+Project Status
+
+Version: 0.1.0
+Development status: In development
+
+This project is under development. Features, compatibility and installation instructions may change.
 
 Credits
 
 - NZ:P Team — Original game development.
-- RoyalJupiter and Dia — Porting credits listed in the PortMaster version metadata.
-- PortMaster Team — PortMaster platform and ecosystem.
+- RoyalJupiter and Dia — PortMaster porting credits.
+- PortMaster Team — PortMaster platform.
+- CodeZombie and goodluckOS contributors — Operating system and community support.
 - nataninacio460-ui — goodluckOS adaptation.
 
-All original contributors retain credit for their respective work.
+Related Projects
 
-Version
-
-- Adaptation version: 0.1.0
-- Target platform: goodluckOS
-- Architecture: ARMv7 devices (compatibility must be verified on each supported device).
-
-Compatibility
-
-Compatibility depends on the device hardware, operating system version, libraries and executable architecture.
-
-Testing on the target device is required before declaring a version fully compatible.
-
-Installation
-
-Installation instructions will be added after the adaptation and installation process have been fully tested and documented.
-
-Repository Contents
-
-This repository is intended to contain:
-
-- Adaptation files.
-- Configuration files.
-- Launch scripts.
-- Documentation.
-- Compatibility notes.
-- Release information.
-
-Distribution and Licensing
-
-The complete game package is not included in this repository by default.
-
-Executables, libraries, game assets and other third-party components remain subject to their respective licenses and redistribution permissions.
-
-Do not redistribute copyrighted game files or third-party components without the necessary authorization.
+- "Nazi Zombies: Portable" (https://github.com/nzp-team/nzportable)
+- "PortMaster" (https://portmaster.games/)
+- "goodluckOS" (https://github.com/CodeZombie/goodluckOS)
 
 Disclaimer
 
-This is an independent, unofficial community project.
+This is an unofficial community project. It is not affiliated with, sponsored by or endorsed by the NZ:P Team, PortMaster or the goodluckOS developers.
 
-It is not affiliated with, sponsored by, or endorsed by the NZ:P Team, PortMaster or the goodluckOS developers.
-
-All trademarks, game assets and original code belong to their respective owners.
+All original code, trademarks and game assets belong to their respective owners.
