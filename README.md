@@ -1,67 +1,38 @@
-Nazi Zombies: Portable
+# Nazi Zombies: Portable for GA36-MB (goodluckOS)
 
-goodluckOS Community Port
+An adaptation of the PortMaster port for goodluckOS. PortMaster is not needed to run it.
 
-An unofficial community adaptation of Nazi Zombies: Portable for handheld devices running goodluckOS.
+**Game data is not included.** You must supply your own files.
 
----
+## Installation
 
-Overview
+1. Download `nazizombies-goodluckos-sem-dados.zip` from Releases.
+2. Extract it to the root of the HOME partition, merging folders (`.local` is hidden).
+3. Download the Nazi Zombies port from PortMaster.
+4. Copy its `nazizombies/game/nzp` folder to `ports/nazizombies/game/nzp`.
+5. Open **Ports > Nazi Zombies**.
 
-This project aims to adapt the PortMaster version of Nazi Zombies: Portable to run on goodluckOS-compatible devices.
+## Features
 
-The goal is to provide a properly configured and functional version for the target operating system.
+- ARMv7 (armhf) engine from the original port.
+- 640x480 display and controls set up on first launch.
+- L1 to aim, R1 to shoot, START + SELECT to quit.
+- sRGB disabled, with fallback video settings.
 
-Project Information
+## Known limitations
 
-Detail| Information
-Project| Nazi Zombies: Portable
-Base| PortMaster version
-Target OS| goodluckOS
-Target Architecture| ARMv7
-Adaptation Version| 0.1.0
-Status| In Development
+No gamepad mouse or text input mode, so option sliders and name changing may not work.
 
-Features
+## Troubleshooting
 
-- PortMaster-based adaptation.
-- goodluckOS compatibility.
-- ARMv7 architecture target.
-- Dedicated launch configuration.
-- Handheld device support.
+Open an issue and attach `ports/nazizombies/log.txt`.
 
-Installation
+## Source code
 
-Installation instructions will be published after testing is completed.
+Engine: FTEQW (GPL v2), https://github.com/nzp-team/fteqw
+Commit `1d0b3976d6c6fd7aa503387185984dfc28406555` with `src/nzp.patch` (inside the zip).
 
-Downloads
+## Credits
 
-No public release is currently available.
-
-Release packages will be published after compatibility testing and license verification.
-
-Compatibility
-
-Compatibility depends on the device hardware, operating system version and required libraries.
-
-Testing is still required before confirming supported devices.
-
-Credits
-
-- NZ:P Team: Original game development.
-- RoyalJupiter and Dia: PortMaster porting credits.
-- PortMaster Team: PortMaster platform.
-- CodeZombie and goodluckOS contributors: Operating system.
-- nataninacio460-ui: goodluckOS adaptation.
-
-Related Projects
-
-- "Original NZ:P Project" (https://github.com/nzp-team/nzportable)
-- "PortMaster" (https://portmaster.games/)
-- "goodluckOS" (https://github.com/CodeZombie/goodluckOS)
-
-Disclaimer
-
-This is an unofficial community project. It is not affiliated with, sponsored by or endorsed by the NZ:P Team, PortMaster or the goodluckOS developers.
-
-All original code, trademarks and game assets belong to their respective owners.
+- Game: NZ:P Team
+- PortMaster port: RoyalJupiter and Dia
